@@ -1,0 +1,9 @@
+[package]
+name = "meminfo-reporter"
+version = "0.1.0"
+edition = "2021"
+authors = ["rist-kpy"]
+description = "Report memory pressure from /proc/meminfo"
+license = "MIT"
+
+[dependencies]
